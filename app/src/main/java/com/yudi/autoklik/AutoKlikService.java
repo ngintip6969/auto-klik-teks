@@ -4,7 +4,7 @@ import android.accessibilityservice.AccessibilityService;
 import android.accessibilityservice.GestureDescription;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
-import android.graphics.HardwareBuffer;
+import android.hardware.HardwareBuffer;
 import android.graphics.Path;
 import android.graphics.Point;
 import android.graphics.Rect;
